@@ -1,0 +1,167 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #222;
+}
+
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+
+.sidebar {
+  width: 240px;
+  background-color: #1e293b;
+  color: white;
+  padding: 25px 15px;
+}
+
+.logo {
+  margin-bottom: 35px;
+  text-align: center;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #cbd5e1;
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.nav-link:hover {
+  background-color: #334155;
+  color: white;
+}
+
+/* Active sidebar link */
+
+.nav-link.active {
+  background-color: #2563eb;
+  color: white;
+}
+
+/* Main content */
+
+.main-content {
+  flex: 1;
+  padding: 35px;
+  min-width: 0;
+}
+
+.page-title {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.page-description {
+  color: #64748b;
+  margin-bottom: 25px;
+}
+
+/* Home card */
+
+.welcome-card {
+  background-color: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px #00000010;
+}
+
+.welcome-card h2 {
+  margin-bottom: 12px;
+}
+
+.welcome-card p {
+  color: #64748b;
+  line-height: 1.6;
+}
+
+/* Tasks table */
+
+.table-container {
+  background-color: white;
+  border-radius: 12px;
+  overflow-x: auto;
+  box-shadow: 0 2px 8px #00000010;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 16px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+  background-color: #eaf0f8;
+  color: #334155;
+}
+
+tr:hover {
+  background-color: #f8fafc;
+}
+
+/* Task status */
+
+.status {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.completed {
+  background-color: #dcfce7;
+  color: #15803d;
+}
+
+.pending {
+  background-color: #fef3c7;
+  color: #b45309;
+}
+
+.error-message {
+  color: #dc2626;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  .sidebar {
+    width: 150px;
+    padding: 15px 8px;
+  }
+
+  .main-content {
+    padding: 20px 12px;
+  }
+
+  .page-title {
+    font-size: 22px;
+  }
+
+  th,
+  td {
+    padding: 12px;
+  }
+}

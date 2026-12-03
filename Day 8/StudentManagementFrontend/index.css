@@ -1,0 +1,122 @@
+:root {
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  color: #17233a;
+  background: #f3f6fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(218, 228, 255, .75), transparent 34rem),
+    #f3f6fb;
+}
+
+button, input { font: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; opacity: .65; }
+
+.registration-page {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: 32px 16px;
+}
+
+.registration-card {
+  width: min(100%, 470px);
+  padding: 32px;
+  border: 1px solid #e3e9f2;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, .96);
+  box-shadow: 0 18px 55px rgba(31, 51, 91, .1);
+}
+
+.registration-heading { margin-bottom: 24px; text-align: center; }
+.brand-mark {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  margin: 0 auto 17px;
+  place-items: center;
+  border-radius: 13px;
+  color: #fff;
+  background: #315f9d;
+  font-size: 19px;
+  font-weight: 800;
+}
+.eyebrow { margin: 0 0 8px; color: #5478b4; font-size: 10px; font-weight: 800; letter-spacing: 1.4px; }
+.registration-heading h1 { margin: 0 0 8px; color: #17233a; font-size: 27px; letter-spacing: -.7px; }
+.description { margin: 0; color: #748198; font-size: 13px; line-height: 1.5; }
+
+.form-message { margin-bottom: 16px; padding: 11px 13px; border: 1px solid; border-radius: 8px; font-size: 12px; line-height: 1.5; }
+.form-message-error { color: #9c2f3d; border-color: #efcdd2; background: #fff3f4; }
+.form-message-success { color: #276344; border-color: #c5e8d2; background: #effaf3; }
+
+.student-form { display: grid; gap: 15px; }
+.image-picker {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-height: 76px;
+  padding: 11px;
+  border: 1px dashed #cbd7e8;
+  border-radius: 9px;
+  background: #f9fbfe;
+  cursor: pointer;
+}
+.image-picker input { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); }
+.image-picker:focus-within { outline: 2px solid #8da7d7; outline-offset: 2px; }
+.image-placeholder, .image-preview {
+  display: grid;
+  width: 52px;
+  height: 52px;
+  flex: 0 0 52px;
+  place-items: center;
+  border-radius: 10px;
+  object-fit: cover;
+}
+.image-placeholder { color: #315f9d; background: #eaf1fb; font-size: 27px; font-weight: 300; }
+.image-copy { display: grid; gap: 5px; }
+.image-copy strong { color: #34445d; font-size: 12px; }
+.image-copy small { color: #7e8ba0; font-size: 10px; }
+
+.form-field { display: grid; gap: 7px; color: #42516a; font-size: 12px; font-weight: 700; }
+.form-field input {
+  width: 100%;
+  height: 43px;
+  padding: 0 12px;
+  border: 1px solid #d5deeb;
+  border-radius: 8px;
+  outline: 0;
+  color: #17233a;
+  background: #fff;
+  font-size: 13px;
+  font-weight: 400;
+}
+.form-field input::placeholder { color: #a4afbf; }
+.form-field input:focus { border-color: #7192c6; box-shadow: 0 0 0 3px rgba(49, 95, 157, .12); }
+.submit-button {
+  min-height: 45px;
+  margin-top: 3px;
+  border: 0;
+  border-radius: 8px;
+  color: #fff;
+  background: #315f9d;
+  font-size: 13px;
+  font-weight: 700;
+  transition: background .15s ease;
+}
+.submit-button:hover:not(:disabled) { background: #274f86; }
+.reset-button { display: block; margin: 13px auto 0; border: 0; color: #6e7c92; background: transparent; font-size: 11px; }
+.reset-button:hover:not(:disabled) { color: #315f9d; }
+
+@media (max-width: 480px) {
+  .registration-card { padding: 25px 20px; }
+  .registration-heading h1 { font-size: 24px; }
+}
